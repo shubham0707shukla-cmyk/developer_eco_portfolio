@@ -1,0 +1,8 @@
+===== Shubham Shukla | Roll No: 2601420020 | Fri Dec 4 21:40:25 IST 2026 =====
+
+CPU Model : Apple M5
+CPU Cores : 10 (4 performance + 6 efficiency)
+
+Total Memory: 3.5Gi  Used Memory: 298Mi  
+
+Report generated successfully.
